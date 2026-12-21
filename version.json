@@ -1,1 +1,1 @@
-{"download_url":"","force_update":false,"minimum_supported_version":0,"release_notes":"Placeholder — no release is published yet.","sha256":"","version_code":36,"version_name":"3.6.0"}
+{"download_url":"","force_update":false,"minimum_supported_version":0,"release_notes":"Placeholder — no release is published yet. The release workflow fills download_url and sha256 with the real GitHub Release asset when Johnson links a repository and pushes a v* tag.","sha256":"","version_code":36,"version_name":"3.6.0"}
