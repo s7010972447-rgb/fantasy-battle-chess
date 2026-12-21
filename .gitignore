@@ -1,1 +1,9 @@
+*.apk
+*.idsig
 *.keystore
+backup-*/
+backups/
+tools-*/evidence/
+game/.godot/
+__pycache__/
+*.avi
