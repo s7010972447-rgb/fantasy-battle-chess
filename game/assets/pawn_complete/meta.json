@@ -1,0 +1,262 @@
+{
+ "light_crossbow": [
+  {
+   "file": "light_crossbow_1.png",
+   "w": 494,
+   "h": 513,
+   "centroid_x": 0.44
+  },
+  {
+   "file": "light_crossbow_2.png",
+   "w": 478,
+   "h": 616,
+   "centroid_x": 0.397
+  },
+  {
+   "file": "light_crossbow_3.png",
+   "w": 482,
+   "h": 616,
+   "centroid_x": 0.362
+  },
+  {
+   "file": "light_crossbow_4.png",
+   "w": 514,
+   "h": 615,
+   "centroid_x": 0.391
+  }
+ ],
+ "shadow_crossbow": [
+  {
+   "file": "shadow_crossbow_1.png",
+   "w": 398,
+   "h": 527,
+   "centroid_x": 0.419
+  },
+  {
+   "file": "shadow_crossbow_2.png",
+   "w": 517,
+   "h": 592,
+   "centroid_x": 0.448
+  },
+  {
+   "file": "shadow_crossbow_3.png",
+   "w": 500,
+   "h": 595,
+   "centroid_x": 0.316
+  },
+  {
+   "file": "shadow_crossbow_4.png",
+   "w": 636,
+   "h": 593,
+   "centroid_x": 0.425
+  }
+ ],
+ "light_axe": [
+  {
+   "file": "light_axe_1.png",
+   "w": 408,
+   "h": 621,
+   "centroid_x": 0.461
+  },
+  {
+   "file": "light_axe_2.png",
+   "w": 467,
+   "h": 787,
+   "centroid_x": 0.48
+  },
+  {
+   "file": "light_axe_3.png",
+   "w": 656,
+   "h": 556,
+   "centroid_x": 0.439
+  },
+  {
+   "file": "light_axe_4.png",
+   "w": 466,
+   "h": 558,
+   "centroid_x": 0.534
+  }
+ ],
+ "shadow_axe": [
+  {
+   "file": "shadow_axe_1.png",
+   "w": 455,
+   "h": 611,
+   "centroid_x": 0.484
+  },
+  {
+   "file": "shadow_axe_2.png",
+   "w": 523,
+   "h": 856,
+   "centroid_x": 0.548
+  },
+  {
+   "file": "shadow_axe_3.png",
+   "w": 730,
+   "h": 575,
+   "centroid_x": 0.429
+  },
+  {
+   "file": "shadow_axe_4.png",
+   "w": 481,
+   "h": 535,
+   "centroid_x": 0.492
+  }
+ ],
+ "light_dagger": [
+  {
+   "file": "light_dagger_1.png",
+   "w": 396,
+   "h": 538,
+   "centroid_x": 0.469
+  },
+  {
+   "file": "light_dagger_2.png",
+   "w": 588,
+   "h": 529,
+   "centroid_x": 0.485
+  },
+  {
+   "file": "light_dagger_3.png",
+   "w": 504,
+   "h": 595,
+   "centroid_x": 0.361
+  },
+  {
+   "file": "light_dagger_4.png",
+   "w": 739,
+   "h": 530,
+   "centroid_x": 0.409
+  }
+ ],
+ "shadow_dagger": [
+  {
+   "file": "shadow_dagger_1.png",
+   "w": 394,
+   "h": 472,
+   "centroid_x": 0.438
+  },
+  {
+   "file": "shadow_dagger_2.png",
+   "w": 562,
+   "h": 467,
+   "centroid_x": 0.45
+  },
+  {
+   "file": "shadow_dagger_3.png",
+   "w": 530,
+   "h": 482,
+   "centroid_x": 0.416
+  },
+  {
+   "file": "shadow_dagger_4.png",
+   "w": 668,
+   "h": 465,
+   "centroid_x": 0.415
+  }
+ ],
+ "light_mace": [
+  {
+   "file": "light_mace_1.png",
+   "w": 407,
+   "h": 620,
+   "centroid_x": 0.525
+  },
+  {
+   "file": "light_mace_2.png",
+   "w": 490,
+   "h": 738,
+   "centroid_x": 0.555
+  },
+  {
+   "file": "light_mace_3.png",
+   "w": 629,
+   "h": 664,
+   "centroid_x": 0.481
+  },
+  {
+   "file": "light_mace_4.png",
+   "w": 460,
+   "h": 675,
+   "centroid_x": 0.413
+  }
+ ],
+ "shadow_mace": [
+  {
+   "file": "shadow_mace_1.png",
+   "w": 406,
+   "h": 511,
+   "centroid_x": 0.565
+  },
+  {
+   "file": "shadow_mace_2.png",
+   "w": 450,
+   "h": 653,
+   "centroid_x": 0.492
+  },
+  {
+   "file": "shadow_mace_3.png",
+   "w": 631,
+   "h": 508,
+   "centroid_x": 0.451
+  },
+  {
+   "file": "shadow_mace_4.png",
+   "w": 534,
+   "h": 509,
+   "centroid_x": 0.55
+  }
+ ],
+ "light_halberd": [
+  {
+   "file": "light_halberd_1.png",
+   "w": 561,
+   "h": 504,
+   "centroid_x": 0.351
+  },
+  {
+   "file": "light_halberd_2.png",
+   "w": 427,
+   "h": 524,
+   "centroid_x": 0.441
+  },
+  {
+   "file": "light_halberd_3.png",
+   "w": 748,
+   "h": 462,
+   "centroid_x": 0.382
+  },
+  {
+   "file": "light_halberd_4.png",
+   "w": 490,
+   "h": 503,
+   "centroid_x": 0.361
+  }
+ ],
+ "shadow_halberd": [
+  {
+   "file": "shadow_halberd_1.png",
+   "w": 481,
+   "h": 628,
+   "centroid_x": 0.401
+  },
+  {
+   "file": "shadow_halberd_2.png",
+   "w": 437,
+   "h": 632,
+   "centroid_x": 0.431
+  },
+  {
+   "file": "shadow_halberd_3.png",
+   "w": 727,
+   "h": 455,
+   "centroid_x": 0.36
+  },
+  {
+   "file": "shadow_halberd_4.png",
+   "w": 465,
+   "h": 638,
+   "centroid_x": 0.402
+  }
+ ]
+}

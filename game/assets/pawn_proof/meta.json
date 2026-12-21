@@ -1,0 +1,90 @@
+{
+ "light_spear": [
+  {
+   "file": "light_spear_1.png",
+   "w": 391,
+   "h": 953
+  },
+  {
+   "file": "light_spear_2.png",
+   "w": 458,
+   "h": 910
+  },
+  {
+   "file": "light_spear_3.png",
+   "w": 561,
+   "h": 682
+  },
+  {
+   "file": "light_spear_4.png",
+   "w": 451,
+   "h": 692
+  }
+ ],
+ "shadow_spear": [
+  {
+   "file": "shadow_spear_1.png",
+   "w": 374,
+   "h": 870
+  },
+  {
+   "file": "shadow_spear_2.png",
+   "w": 440,
+   "h": 813
+  },
+  {
+   "file": "shadow_spear_3.png",
+   "w": 560,
+   "h": 620
+  },
+  {
+   "file": "shadow_spear_4.png",
+   "w": 466,
+   "h": 622
+  }
+ ],
+ "light_sword": [
+  {
+   "file": "light_sword_1.png",
+   "w": 422,
+   "h": 904
+  },
+  {
+   "file": "light_sword_2.png",
+   "w": 449,
+   "h": 862
+  },
+  {
+   "file": "light_sword_3.png",
+   "w": 660,
+   "h": 674
+  },
+  {
+   "file": "light_sword_4.png",
+   "w": 463,
+   "h": 672
+  }
+ ],
+ "shadow_sword": [
+  {
+   "file": "shadow_sword_1.png",
+   "w": 422,
+   "h": 995
+  },
+  {
+   "file": "shadow_sword_2.png",
+   "w": 452,
+   "h": 814
+  },
+  {
+   "file": "shadow_sword_3.png",
+   "w": 775,
+   "h": 636
+  },
+  {
+   "file": "shadow_sword_4.png",
+   "w": 424,
+   "h": 710
+  }
+ ]
+}
